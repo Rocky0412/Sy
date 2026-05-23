@@ -1,5 +1,8 @@
 package org.example;
 
+import org.example.FactoryDesignPattern.FactoryMethod.EmailNotification;
+import org.example.FactoryDesignPattern.FactoryMethod.Notification;
+import org.example.FactoryDesignPattern.FactoryMethod.TeamFactory;
 import org.example.FactoryDesignPattern.SimpleFactory.Button;
 import org.example.FactoryDesignPattern.SimpleFactory.MacButtonFactory;
 import org.example.FactoryDesignPattern.SimpleFactory.WindowButtonFactory;
@@ -21,5 +24,8 @@ public class Main {
         windowbutton.excute();
         Button MacButton = new MacButtonFactory().createButton();
         MacButton.excute();
+
+        Notification notification = new TeamFactory().createNotification();
+        notification.sendNotification();
     }
 }
